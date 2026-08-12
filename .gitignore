@@ -1,0 +1,14 @@
+# Dependencies
+node_modules
+.pnpm-store
+
+# Environment & Build
+.env
+.env.local
+.ds_store
+dist
+build
+.vercel
+
+# System
+thumbs.db
